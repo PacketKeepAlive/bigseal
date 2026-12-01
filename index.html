@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" type="image/x-icon" href="assets/fatseal.ico">
+    <title>Fat SEEEEAL</title>
+    <style>
+        * { box-sizing: border-box; }
+        html, body { min-height: 100%; margin: 0; }
+        body {
+            min-height: 100vh; background: #000; color: #fff;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex; flex-direction: column; align-items: center;
+            text-align: center; overflow: hidden;
+        }
+        h1 {
+            margin: 0; padding: clamp(42px, 9vh, 100px) 20px 0;
+            font-size: clamp(24px, 4vw, 42px); font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+        main {
+            flex: 1; width: 100%; display: flex; align-items: center;
+            justify-content: center; padding: 28px 20px 8vh;
+        }
+        button {
+            display: block; padding: 0; border: 0; background: transparent;
+            cursor: pointer; -webkit-tap-highlight-color: transparent;
+        }
+        button:focus-visible { outline: 2px solid #fff; outline-offset: 8px; border-radius: 12px; }
+        img {
+            display: block; width: min(72vw, 560px, 68vh); max-width: 100%;
+            height: auto; object-fit: contain; user-select: none; -webkit-user-drag: none;
+        }
+    </style>
+    <script src="assets/seal.js" defer></script>
+</head>
+<body>
+<h1>Click to pet fat seal</h1>
+<main>
+    <button id="pet-seal" type="button" aria-label="Pet the seal">
+        <img id="seal-image" src="assets/fatseal.webp" alt="A round, spotted seal">
+    </button>
+</main>
+</body>
+</html>
